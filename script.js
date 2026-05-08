@@ -1,28 +1,25 @@
 // Nav scroll effect
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 40);
+  nav.classList.toggle('scrolled', window.scrollY > 48);
 }, { passive: true });
 
-// Wrap hero title lines in <span> for clip animation
-document.querySelectorAll('.hero__title .reveal-line').forEach(line => {
-  line.innerHTML = `<span>${line.innerHTML}</span>`;
-});
-
 // Scroll reveal
-const revealObserver = new IntersectionObserver(
+const observer = new IntersectionObserver(
   entries => entries.forEach(e => {
     if (e.isIntersecting) {
       e.target.classList.add('visible');
-      revealObserver.unobserve(e.target);
+      observer.unobserve(e.target);
     }
   }),
-  { threshold: 0.12 }
+  { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
 );
-document.querySelectorAll('.feature-item, .plan, .section-header, .cta-banner__inner > *').forEach((el, i) => {
+document.querySelectorAll(
+  '.feature-card, .step, .plan, .quote-card, .section-header, .proof__inner'
+).forEach((el, i) => {
   el.classList.add('reveal');
-  el.style.transitionDelay = `${(i % 4) * 80}ms`;
-  revealObserver.observe(el);
+  el.style.transitionDelay = `${(i % 3) * 90}ms`;
+  observer.observe(el);
 });
 
 // Smooth scroll

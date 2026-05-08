@@ -3,84 +3,165 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YourApp — Ship 10× Faster</title>
+  <title>Xapa — Play, that changes business.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <div class="noise"></div>
-
   <!-- NAV -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#" class="logo">YourApp</a>
+      <a href="#" class="logo">
+        <img src="assets/xapalogo.png" alt="Xapa" class="logo-img" />
+      </a>
       <nav class="nav__links">
         <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
         <a href="#pricing">Pricing</a>
-        <a href="#" class="nav__cta">Get started →</a>
+        <a href="#" class="btn btn--ghost btn--sm">Sign in</a>
+        <a href="#" class="btn btn--primary btn--sm">Get started</a>
       </nav>
     </div>
   </header>
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__orb"></div>
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+    </div>
     <div class="container hero__inner">
-      <div class="hero__tag">
-        <span class="tag-dot"></span>
-        Now in public beta
+      <div class="hero__eyebrow">
+        <span class="eyebrow-dot"></span>
+        Now available · Public beta
       </div>
       <h1 class="hero__title">
-        <span class="reveal-line">Do amazing</span>
-        <span class="reveal-line">things <em>10×</em></span>
-        <span class="reveal-line">faster.</span>
+        Play, that <em>changes</em><br>business.
       </h1>
-      <div class="hero__bottom">
-        <p class="hero__sub">YourApp helps teams ship more with less effort.<br>Automate the boring stuff, focus on what matters.</p>
-        <div class="hero__cta">
-          <a href="#" class="btn btn--primary">Start for free</a>
-          <a href="#features" class="btn btn--text">See how it works <span>↓</span></a>
-          <p class="hero__note">No credit card required · Free forever plan</p>
-        </div>
+      <p class="hero__sub">Xapa is the AI mentor and daily practice that builds the human skills AI can't replace — in five minutes a day that feel like play, not training.</p>
+      <div class="hero__cta">
+        <a href="#" class="btn btn--coral btn--lg">Start playing free</a>
+        <a href="#how-it-works" class="btn btn--outline-white btn--lg">See how it works</a>
+      </div>
+      <p class="hero__note">No credit card required · Free forever plan · 5 minutes a day</p>
+    </div>
+    <div class="hero__scroll">↓</div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="proof">
+    <div class="container proof__inner">
+      <p class="proof__label">Trusted by teams at</p>
+      <div class="proof__logos">
+        <span>Okta</span>
+        <span>Salesforce</span>
+        <span>HubSpot</span>
+        <span>Stripe</span>
+        <span>Figma</span>
       </div>
     </div>
-    <div class="hero__scroll-hint">scroll</div>
   </section>
 
   <!-- FEATURES -->
   <section id="features" class="features">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">Features</span>
-        <h2>Everything you need,<br>nothing you don't</h2>
+        <div class="eyebrow-label">Features</div>
+        <h2>Everything you need to<br><em>lead differently.</em></h2>
+        <p class="section-sub">Four tools, one daily habit. Xapa builds the capabilities AI multiplies but cannot replace.</p>
       </div>
-      <div class="features__list">
-        <div class="feature-item" data-num="01">
-          <h3>Lightning fast</h3>
-          <p>Built for speed from the ground up. Sub-second response times, every time.</p>
+      <div class="features__grid">
+
+        <div class="feature-card feature-card--wide">
+          <div class="feature-card__text">
+            <div class="feature-card__tag">Xapa AI</div>
+            <h3>Your personal AI mentor.<br>In your context.</h3>
+            <p>A concierge tuned to your company, your team, and you. Not generic. Not a chatbot. A mentor that shows up in the moments that matter.</p>
+          </div>
+          <div class="feature-card__visual">
+            <div class="chat-bubble chat-bubble--ai">What's the one thing holding your team back this week?</div>
+            <div class="chat-bubble chat-bubble--user">Honestly? We keep shipping without alignment.</div>
+            <div class="chat-bubble chat-bubble--ai">Let's fix that. Here's a 4-minute Xperience for your situation.</div>
+          </div>
         </div>
-        <div class="feature-item" data-num="02">
-          <h3>Secure by default</h3>
-          <p>End-to-end encryption, SSO support, and SOC 2 compliance out of the box.</p>
+
+        <div class="feature-card">
+          <div class="feature-card__tag">Xperience</div>
+          <h3>Five minutes.<br>Real behavior change.</h3>
+          <p>Bite-sized practice quests that build muscle, not just knowledge. Scenario-based, contextual, always under five minutes.</p>
+          <div class="quest-card">
+            <div class="quest-header">
+              <span class="quest-label">Today's Xperience</span>
+              <span class="quest-time">4 min</span>
+            </div>
+            <div class="quest-title">The hard feedback talk</div>
+            <div class="quest-bar"><div class="quest-bar__fill"></div></div>
+            <div class="quest-xp">+50 XP · Xpert: Kim Scott</div>
+          </div>
         </div>
-        <div class="feature-item" data-num="03">
-          <h3>Integrates with everything</h3>
-          <p>Connect to your existing tools with one click. 100+ integrations available.</p>
+
+        <div class="feature-card">
+          <div class="feature-card__tag">Xavatar</div>
+          <h3>Your voice,<br>at every level.</h3>
+          <p>A leader's vision, values, and judgment — distilled into an AI presence that reaches every employee, every day.</p>
+          <div class="avatar-card">
+            <div class="avatar-ring">
+              <div class="avatar-inner">CEO</div>
+            </div>
+            <div class="avatar-info">
+              <b>Ask your Xavatar</b>
+              <span>Your CEO · in their own voice</span>
+            </div>
+          </div>
         </div>
-        <div class="feature-item" data-num="04">
-          <h3>Real-time analytics</h3>
-          <p>Understand what's happening in your product with live dashboards.</p>
+
+        <div class="feature-card feature-card--accent">
+          <div class="feature-card__tag feature-card__tag--light">Xpert</div>
+          <h3>Learn from the people<br>who've done it.</h3>
+          <p>Authors, coaches, and thought leaders woven directly into your practice. Not a course — a curated mentor in your pocket.</p>
+          <div class="xpert-list">
+            <div class="xpert-card">
+              <div class="xpert-avatar">KS</div>
+              <div><b>Kim Scott</b><span>Author, Radical Candor</span></div>
+            </div>
+            <div class="xpert-card">
+              <div class="xpert-avatar xpert-avatar--teal">AG</div>
+              <div><b>Adam Grant</b><span>Organizational psychologist</span></div>
+            </div>
+          </div>
         </div>
-        <div class="feature-item" data-num="05">
-          <h3>AI-powered</h3>
-          <p>Smart suggestions and automation that learn from how your team works.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works" class="how">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow-label eyebrow-label--light">How it works</div>
+        <h2>Five minutes. Every day.<br><em>That's the whole ask.</em></h2>
+      </div>
+      <div class="how__steps">
+        <div class="step">
+          <div class="step__num">01</div>
+          <h3>Xapify your company</h3>
+          <p>We embed your company's mission, strategy, and values into Xapa. It learns your context — not just generic best practices.</p>
         </div>
-        <div class="feature-item" data-num="06">
-          <h3>Global infrastructure</h3>
-          <p>Deployed across 20+ regions for low latency wherever your users are.</p>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <h3>Your team plays daily</h3>
+          <p>Each morning, a personalized five-minute Xperience — a scenario, a challenge, a mentor moment. Built into the routine.</p>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <h3>Skills become habits</h3>
+          <p>Frequency × time-on-task = behavior change. Practiced daily, the capabilities compound. Leadership becomes lived, not trained.</p>
         </div>
       </div>
     </div>
@@ -90,49 +171,66 @@
   <section id="pricing" class="pricing">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">Pricing</span>
-        <h2>Simple,<br>transparent pricing</h2>
+        <div class="eyebrow-label">Pricing</div>
+        <h2>Simple pricing.<br><em>Serious impact.</em></h2>
+        <p class="section-sub">Start free. Scale when you're ready. No surprises.</p>
       </div>
       <div class="pricing__grid">
         <div class="plan">
-          <div class="plan__name">Free</div>
+          <div class="plan__name">Starter</div>
           <div class="plan__price">$0<span>/mo</span></div>
-          <p class="plan__desc">Perfect for individuals and small projects.</p>
+          <p class="plan__desc">For individuals building the habit.</p>
           <ul class="plan__features">
-            <li>Up to 3 projects</li>
-            <li>5 team members</li>
-            <li>Basic analytics</li>
-            <li>Community support</li>
+            <li>5 Xperiences per month</li>
+            <li>Xapa AI assistant</li>
+            <li>1 Xpert library</li>
+            <li>Mobile app access</li>
           </ul>
-          <a href="#" class="btn btn--outline btn--full">Get started</a>
+          <a href="#" class="btn btn--outline btn--full">Start free</a>
         </div>
         <div class="plan plan--featured">
           <div class="plan__badge">Most popular</div>
-          <div class="plan__name">Pro</div>
-          <div class="plan__price">$29<span>/mo</span></div>
-          <p class="plan__desc">For growing teams that need more power.</p>
+          <div class="plan__name">Team</div>
+          <div class="plan__price">$29<span>/seat/mo</span></div>
+          <p class="plan__desc">For teams that want to lead differently.</p>
           <ul class="plan__features">
-            <li>Unlimited projects</li>
-            <li>Unlimited team members</li>
-            <li>Advanced analytics</li>
+            <li>Unlimited Xperiences</li>
+            <li>Full Xapa AI · contextual</li>
+            <li>All Xpert libraries</li>
+            <li>Xavatar setup</li>
+            <li>Team analytics</li>
             <li>Priority support</li>
-            <li>AI features</li>
-            <li>Custom integrations</li>
           </ul>
-          <a href="#" class="btn btn--accent btn--full">Start free trial</a>
+          <a href="#" class="btn btn--coral btn--full">Start free trial</a>
         </div>
         <div class="plan">
           <div class="plan__name">Enterprise</div>
           <div class="plan__price">Custom</div>
-          <p class="plan__desc">For large organizations with custom needs.</p>
+          <p class="plan__desc">For organizations that want Xapa in their DNA.</p>
           <ul class="plan__features">
-            <li>Everything in Pro</li>
+            <li>Everything in Team</li>
+            <li>Custom Xapify onboarding</li>
             <li>SSO / SAML</li>
-            <li>SLA guarantee</li>
-            <li>Dedicated support</li>
-            <li>Custom contracts</li>
+            <li>Dedicated success manager</li>
+            <li>SLA + compliance docs</li>
           </ul>
-          <a href="#" class="btn btn--outline btn--full">Contact sales</a>
+          <a href="#" class="btn btn--outline btn--full">Contact us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-section">
+    <div class="container">
+      <div class="quote-card">
+        <p class="quote-text">"This is not like a training course you forget.<br>I used it with my team immediately."</p>
+        <div class="quote-attr">
+          <div class="quote-avatar">M</div>
+          <div>
+            <b>Manager, Okta</b>
+            <span>People leader, 40-person team</span>
+          </div>
         </div>
       </div>
     </div>
@@ -141,23 +239,31 @@
   <!-- CTA BANNER -->
   <section class="cta-banner">
     <div class="container cta-banner__inner">
-      <p class="cta-banner__label">Get started today</p>
-      <h2>Ready to ship<br><em>faster than ever?</em></h2>
-      <a href="#" class="btn btn--accent btn--lg">Start for free →</a>
-      <p class="cta-banner__note">Trusted by 10,000+ teams worldwide</p>
+      <div class="eyebrow-label eyebrow-label--light">Get started today</div>
+      <h2>Lead differently.<br>Starting <em>tomorrow morning.</em></h2>
+      <div class="cta-banner__btns">
+        <a href="#" class="btn btn--white btn--lg">Start playing free →</a>
+        <a href="#" class="btn btn--outline-white btn--lg">Talk to us</a>
+      </div>
+      <p class="cta-banner__note">Five minutes a day · No credit card · Cancel anytime</p>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer__inner">
-      <span class="logo">YourApp</span>
-      <p>© 2026 YourApp, Inc.</p>
+      <a href="#" class="footer__logo">
+        <img src="assets/xapalogo.png" alt="Xapa" class="logo-img logo-img--sm logo-img--white" />
+      </a>
+      <p class="footer__tagline">χαρά — joy &nbsp;·&nbsp; Play, that changes business.</p>
       <nav class="footer__links">
         <a href="#">Privacy</a>
         <a href="#">Terms</a>
-        <a href="#">Contact</a>
+        <a href="#">brand@xapa.com</a>
       </nav>
+    </div>
+    <div class="container footer__copy">
+      <p>© 2026 Xapa World, Inc. All rights reserved.</p>
     </div>
   </footer>
 
