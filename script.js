@@ -1,4 +1,31 @@
-// Smooth scroll for anchor links
+// Nav scroll effect
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+// Wrap hero title lines in <span> for clip animation
+document.querySelectorAll('.hero__title .reveal-line').forEach(line => {
+  line.innerHTML = `<span>${line.innerHTML}</span>`;
+});
+
+// Scroll reveal
+const revealObserver = new IntersectionObserver(
+  entries => entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObserver.unobserve(e.target);
+    }
+  }),
+  { threshold: 0.12 }
+);
+document.querySelectorAll('.feature-item, .plan, .section-header, .cta-banner__inner > *').forEach((el, i) => {
+  el.classList.add('reveal');
+  el.style.transitionDelay = `${(i % 4) * 80}ms`;
+  revealObserver.observe(el);
+});
+
+// Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', e => {
     const target = document.querySelector(link.getAttribute('href'));
@@ -7,22 +34,4 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
       target.scrollIntoView({ behavior: 'smooth' });
     }
   });
-});
-
-// Fade-in cards on scroll
-const observer = new IntersectionObserver(
-  entries => entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-    }
-  }),
-  { threshold: 0.1 }
-);
-
-document.querySelectorAll('.card, .plan').forEach(el => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(20px)';
-  el.style.transition = 'opacity .4s ease, transform .4s ease';
-  observer.observe(el);
 });

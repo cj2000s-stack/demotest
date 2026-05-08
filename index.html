@@ -3,70 +3,82 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YourApp — Do Amazing Things Faster</title>
+  <title>YourApp — Ship 10× Faster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <div class="noise"></div>
+
   <!-- NAV -->
-  <header class="nav">
+  <header class="nav" id="nav">
     <div class="container nav__inner">
       <a href="#" class="logo">YourApp</a>
       <nav class="nav__links">
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
-        <a href="#" class="btn btn--sm">Get started</a>
+        <a href="#" class="nav__cta">Get started →</a>
       </nav>
     </div>
   </header>
 
   <!-- HERO -->
   <section class="hero">
+    <div class="hero__orb"></div>
     <div class="container hero__inner">
-      <div class="badge">Now in public beta</div>
-      <h1>Do amazing things<br /><span class="gradient-text">10× faster</span></h1>
-      <p class="hero__sub">YourApp helps teams ship more with less effort. Automate the boring stuff, focus on what matters.</p>
-      <div class="hero__cta">
-        <a href="#" class="btn btn--primary">Start for free</a>
-        <a href="#features" class="btn btn--ghost">See how it works</a>
+      <div class="hero__tag">
+        <span class="tag-dot"></span>
+        Now in public beta
       </div>
-      <p class="hero__note">No credit card required · Free forever plan available</p>
+      <h1 class="hero__title">
+        <span class="reveal-line">Do amazing</span>
+        <span class="reveal-line">things <em>10×</em></span>
+        <span class="reveal-line">faster.</span>
+      </h1>
+      <div class="hero__bottom">
+        <p class="hero__sub">YourApp helps teams ship more with less effort.<br>Automate the boring stuff, focus on what matters.</p>
+        <div class="hero__cta">
+          <a href="#" class="btn btn--primary">Start for free</a>
+          <a href="#features" class="btn btn--text">See how it works <span>↓</span></a>
+          <p class="hero__note">No credit card required · Free forever plan</p>
+        </div>
+      </div>
     </div>
+    <div class="hero__scroll-hint">scroll</div>
   </section>
 
   <!-- FEATURES -->
   <section id="features" class="features">
     <div class="container">
-      <h2 class="section-title">Everything you need</h2>
-      <p class="section-sub">Powerful features that scale with your team.</p>
-      <div class="features__grid">
-        <div class="card">
-          <div class="card__icon">⚡</div>
+      <div class="section-header">
+        <span class="section-label">Features</span>
+        <h2>Everything you need,<br>nothing you don't</h2>
+      </div>
+      <div class="features__list">
+        <div class="feature-item" data-num="01">
           <h3>Lightning fast</h3>
           <p>Built for speed from the ground up. Sub-second response times, every time.</p>
         </div>
-        <div class="card">
-          <div class="card__icon">🔒</div>
+        <div class="feature-item" data-num="02">
           <h3>Secure by default</h3>
           <p>End-to-end encryption, SSO support, and SOC 2 compliance out of the box.</p>
         </div>
-        <div class="card">
-          <div class="card__icon">🔗</div>
+        <div class="feature-item" data-num="03">
           <h3>Integrates with everything</h3>
           <p>Connect to your existing tools with one click. 100+ integrations available.</p>
         </div>
-        <div class="card">
-          <div class="card__icon">📊</div>
+        <div class="feature-item" data-num="04">
           <h3>Real-time analytics</h3>
           <p>Understand what's happening in your product with live dashboards.</p>
         </div>
-        <div class="card">
-          <div class="card__icon">🤖</div>
+        <div class="feature-item" data-num="05">
           <h3>AI-powered</h3>
           <p>Smart suggestions and automation that learn from how your team works.</p>
         </div>
-        <div class="card">
-          <div class="card__icon">🌍</div>
+        <div class="feature-item" data-num="06">
           <h3>Global infrastructure</h3>
           <p>Deployed across 20+ regions for low latency wherever your users are.</p>
         </div>
@@ -77,24 +89,28 @@
   <!-- PRICING -->
   <section id="pricing" class="pricing">
     <div class="container">
-      <h2 class="section-title">Simple pricing</h2>
-      <p class="section-sub">Pick the plan that works for you. Upgrade or downgrade anytime.</p>
+      <div class="section-header">
+        <span class="section-label">Pricing</span>
+        <h2>Simple,<br>transparent pricing</h2>
+      </div>
       <div class="pricing__grid">
         <div class="plan">
           <div class="plan__name">Free</div>
           <div class="plan__price">$0<span>/mo</span></div>
+          <p class="plan__desc">Perfect for individuals and small projects.</p>
           <ul class="plan__features">
             <li>Up to 3 projects</li>
             <li>5 team members</li>
             <li>Basic analytics</li>
             <li>Community support</li>
           </ul>
-          <a href="#" class="btn btn--ghost btn--full">Get started</a>
+          <a href="#" class="btn btn--outline btn--full">Get started</a>
         </div>
         <div class="plan plan--featured">
           <div class="plan__badge">Most popular</div>
           <div class="plan__name">Pro</div>
           <div class="plan__price">$29<span>/mo</span></div>
+          <p class="plan__desc">For growing teams that need more power.</p>
           <ul class="plan__features">
             <li>Unlimited projects</li>
             <li>Unlimited team members</li>
@@ -103,11 +119,12 @@
             <li>AI features</li>
             <li>Custom integrations</li>
           </ul>
-          <a href="#" class="btn btn--primary btn--full">Start free trial</a>
+          <a href="#" class="btn btn--accent btn--full">Start free trial</a>
         </div>
         <div class="plan">
           <div class="plan__name">Enterprise</div>
           <div class="plan__price">Custom</div>
+          <p class="plan__desc">For large organizations with custom needs.</p>
           <ul class="plan__features">
             <li>Everything in Pro</li>
             <li>SSO / SAML</li>
@@ -115,7 +132,7 @@
             <li>Dedicated support</li>
             <li>Custom contracts</li>
           </ul>
-          <a href="#" class="btn btn--ghost btn--full">Contact sales</a>
+          <a href="#" class="btn btn--outline btn--full">Contact sales</a>
         </div>
       </div>
     </div>
@@ -124,9 +141,10 @@
   <!-- CTA BANNER -->
   <section class="cta-banner">
     <div class="container cta-banner__inner">
-      <h2>Ready to get started?</h2>
-      <p>Join thousands of teams already using YourApp.</p>
-      <a href="#" class="btn btn--primary">Start for free →</a>
+      <p class="cta-banner__label">Get started today</p>
+      <h2>Ready to ship<br><em>faster than ever?</em></h2>
+      <a href="#" class="btn btn--accent btn--lg">Start for free →</a>
+      <p class="cta-banner__note">Trusted by 10,000+ teams worldwide</p>
     </div>
   </section>
 
@@ -134,7 +152,7 @@
   <footer class="footer">
     <div class="container footer__inner">
       <span class="logo">YourApp</span>
-      <p>© 2026 YourApp, Inc. All rights reserved.</p>
+      <p>© 2026 YourApp, Inc.</p>
       <nav class="footer__links">
         <a href="#">Privacy</a>
         <a href="#">Terms</a>
